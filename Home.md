@@ -1,2 +1,2 @@
-Welcome to the ayudhaya wiki!
+Welcome to the ayudhaya wiki! <br />
 [Ayudhaya](www.google.co.th)
