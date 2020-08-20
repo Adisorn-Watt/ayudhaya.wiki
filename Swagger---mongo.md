@@ -9,7 +9,7 @@ Config in file `build.gradle`
 // Swagger
 implementation 'org.springdoc:springdoc-openapi-ui:1.4.4'
 ```
-![image](https://github.com/Adisorn-Watt/ayudhaya/docs/swagger.jpg)
+![image](https://github.com/Adisorn-Watt/ayudhaya/blob/master/docs/swagger.jpg)
 
 ## Working with MongoDB
 * [Spring Data Mongo](https://docs.spring.io/spring-data/mongodb/docs/3.0.2.RELEASE/reference/html/#mongo-template)
