@@ -1,2 +1,2 @@
 Welcome to the ayudhaya wiki! <br />
-[Swagger mongo]
+[Swagger](Swagger mongo)
