@@ -2,7 +2,7 @@
 
 ## [Open API Documents](https://springdoc.org/)
 * http://159.65.135.237:8080/swagger-ui.html
-* http://159.65.135.237/:8080/v3/api-docs/
+* http://159.65.135.237:8080/v3/api-docs/
 
 Config in file `build.gradle`
 ```
